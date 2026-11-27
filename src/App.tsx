@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { ArrowDown, ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
 import {
   BLACKSTONEX_URL,
@@ -421,6 +422,7 @@ export default function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
