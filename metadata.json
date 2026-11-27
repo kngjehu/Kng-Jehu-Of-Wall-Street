@@ -1,0 +1,8 @@
+{
+  "name": "Kng Jehu Of Wall Street",
+  "description": "Official luxury personal brand hub for Kng Jehu — Wall Street Forex Strategist, Prop Trading Mentor, and Founder of BlackstoneX Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

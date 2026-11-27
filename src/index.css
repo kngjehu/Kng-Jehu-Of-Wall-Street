@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("/fonts/CreatoDisplay-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("/fonts/CreatoDisplay-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("/fonts/CreatoDisplay-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("/fonts/CreatoDisplay-ExtraBold.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-serif: "Creato Display", system-ui, -apple-system, sans-serif;
+  --font-sans: "Creato Display", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-obsidian: #020104;
+  --color-purple-void: #0B0214;
+  --color-purple-suit: #2B064A;
+  --color-purple-imperial: #3D0966;
+  --color-purple-rim: #5B1291;
+  --color-gold-deep: #6E4706;
+  --color-gold-burnished: #9E690C;
+  --color-gold-glow: #D99B26;
+}
+
+@layer base {
+  html {
+    background-color: #020104;
+    color: #F6F2FA;
+    font-family: "Creato Display", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #020104;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Creato Display", system-ui, -apple-system, sans-serif;
+  }
+
+  .text-purple-elite {
+    background: linear-gradient(135deg, #F6F2FA 0%, #B482E8 55%, #6E23B3 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .btn-gold-external {
+    background: linear-gradient(135deg, #8F5E0A 0%, #5E3B04 52%, #A67010 100%);
+    color: #FFF8E7;
+    border: 1px solid rgba(217, 155, 38, 0.55);
+    box-shadow:
+      0 0 26px -6px rgba(217, 155, 38, 0.55),
+      inset 0 1px 0 rgba(255, 219, 130, 0.28);
+  }
+
+  .btn-gold-external:hover {
+    background: linear-gradient(135deg, #AB7310 0%, #734906 50%, #C28617 100%);
+    border-color: rgba(235, 178, 56, 0.85);
+    box-shadow:
+      0 0 36px -4px rgba(224, 165, 42, 0.78),
+      inset 0 1px 0 rgba(255, 228, 150, 0.4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
