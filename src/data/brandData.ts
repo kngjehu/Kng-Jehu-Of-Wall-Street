@@ -124,16 +124,16 @@ export const DESK_OFFERINGS: DeskOffering[] = [
     index: '02',
     id: 'best-forex-broker',
     title: 'Best Forex Broker',
-    subtitle: 'Exness Partner Desk',
+    subtitle: 'Assexmarkets Partner Desk',
     summary:
-      'Vetted ECN brokerage infrastructure engineered for tight raw spreads, minimal slippage during high-impact sessions, and instant withdrawals.',
+      'Vetted ECN brokerage infrastructure engineered for tight raw spreads, minimal slippage during high-impact sessions, and reliable withdrawals.',
     highlights: [
       'Raw institutional spreads from 0.0 pips on major currency pairs',
       'Low-latency execution suited for scalping and intraday models',
-      'Direct partner registration through Exness',
+      'Direct partner registration through Assexmarkets',
     ],
-    actionLabel: 'Open Exness',
-    href: 'https://www.exness.com/?utm_source=partners&source=app&ex_ol=1&partnerlink_code=cx7tu88cel&track_uid=45dbf078-49e4-44b4-a6f3-498751835cba',
+    actionLabel: 'Open Assexmarkets',
+    href: 'https://my.assexmarkets.com/auth/register?partner_code=4528494',
     external: true,
   },
   {
