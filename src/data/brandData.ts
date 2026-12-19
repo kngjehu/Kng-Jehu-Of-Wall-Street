@@ -37,7 +37,7 @@ export interface AgencyPillar {
   scope: string;
 }
 
-export const BLACKSTONEX_URL = 'https://blackstonexlabs.vercel.app/';
+export const BLACKSTONEX_URL = 'https://blackstonexlabs.vercel.app/#select';
 export const CONTACT_EMAIL = 'kngjehu@gmail.com';
 export const UNIFIED_HANDLE = '@kngjehu';
 export const TELEGRAM_HANDLE = '@kngjehuofwallst';
