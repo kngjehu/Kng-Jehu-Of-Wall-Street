@@ -83,13 +83,13 @@ export default function App() {
           {/* Subtle Sun & Moon Conjunction flanking hero canvas (desktop only) */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -left-24 top-16 hidden xl:block text-[#D99B26] animate-celestial-breathe"
+            className="pointer-events-none absolute -left-24 top-16 hidden xl:block text-[#E8B84B] animate-celestial-breathe"
           >
             <SunAndMoonMark className="h-28 w-28" />
           </div>
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 bottom-20 hidden xl:block text-[#D99B26] animate-celestial-breathe"
+            className="pointer-events-none absolute -right-24 bottom-20 hidden xl:block text-[#E8B84B] animate-celestial-breathe"
           >
             <SunAndMoonMark className="h-24 w-24" />
           </div>
@@ -238,7 +238,7 @@ export default function App() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-0 top-0 flex justify-center sm:top-2"
           >
-            <OuroborosMark className="h-[240px] w-[240px] sm:h-[310px] sm:w-[310px] text-[#D99B26] opacity-[0.08] animate-ouroboros-slow" />
+            <OuroborosMark className="h-[240px] w-[240px] sm:h-[310px] sm:w-[310px] text-[#E8B84B] opacity-[0.22] animate-ouroboros-slow" />
           </div>
 
           <motion.div
@@ -267,7 +267,7 @@ export default function App() {
                       aria-hidden="true"
                       className="pointer-events-none absolute right-6 top-1/2 hidden -translate-y-1/2 sm:block"
                     >
-                      <DoubleHeadedEagleMark className="h-24 w-32 text-[#D99B26] opacity-[0.06] transition-opacity duration-300 group-hover:opacity-[0.12]" />
+                      <DoubleHeadedEagleMark className="h-24 w-32 text-[#E8B84B] opacity-[0.18] transition-opacity duration-300 group-hover:opacity-[0.3]" />
                     </div>
                   )}
                   <div className="relative z-10 min-w-0">
@@ -336,7 +336,7 @@ export default function App() {
           {/* Subtle Sun & Moon background accent in empty outer right space */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-28 top-12 hidden xl:block text-[#D99B26] opacity-[0.06]"
+            className="pointer-events-none absolute -right-28 top-12 hidden xl:block text-[#E8B84B] opacity-[0.22]"
           >
             <SunAndMoonMark className="h-36 w-36" />
           </div>
@@ -441,7 +441,7 @@ export default function App() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 flex items-center justify-center"
         >
-          <DoubleHeadedEagleMark className="h-24 w-32 text-[#D99B26] opacity-[0.07]" />
+          <DoubleHeadedEagleMark className="h-24 w-32 text-[#E8B84B] opacity-[0.2]" />
         </div>
         <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-start justify-between gap-5 px-5 py-9 sm:flex-row sm:items-center sm:px-8">
           <div>

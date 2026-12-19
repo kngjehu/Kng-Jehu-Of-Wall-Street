@@ -52,7 +52,7 @@ export const DoubleHeadedEagleMark: React.FC<SymbolProps> = ({ className = 'w-14
     viewBox="0 0 120 92"
     fill="none"
     stroke="currentColor"
-    strokeWidth="1.15"
+    strokeWidth="1.35"
     strokeLinecap="round"
     strokeLinejoin="round"
     className={className}
@@ -101,14 +101,14 @@ export const SunAndMoonMark: React.FC<SymbolProps> = ({ className = 'w-12 h-12' 
     aria-hidden="true"
   >
     {/* Subtle celestial horizon circle */}
-    <circle cx="60" cy="60" r="52" strokeWidth="0.6" opacity="0.28" />
+    <circle cx="60" cy="60" r="52" strokeWidth="0.85" opacity="0.48" />
     <circle
       cx="60"
       cy="60"
       r="49"
-      strokeWidth="0.5"
+      strokeWidth="0.7"
       strokeDasharray="1.5 5"
-      opacity="0.25"
+      opacity="0.42"
     />
 
     {/* Radiating solar rays (slightly muted behind the moon side) */}
@@ -119,8 +119,8 @@ export const SunAndMoonMark: React.FC<SymbolProps> = ({ className = 'w-12 h-12' 
         y1={ray.y1.toFixed(2)}
         x2={ray.x2.toFixed(2)}
         y2={ray.y2.toFixed(2)}
-        strokeWidth={ray.isCardinal ? '1.15' : ray.isDiagonal ? '0.9' : '0.7'}
-        opacity={ray.isCardinal ? '0.88' : ray.isDiagonal ? '0.68' : '0.45'}
+        strokeWidth={ray.isCardinal ? '1.35' : ray.isDiagonal ? '1.05' : '0.85'}
+        opacity={ray.isCardinal ? '0.96' : ray.isDiagonal ? '0.8' : '0.58'}
       />
     ))}
 
@@ -129,16 +129,16 @@ export const SunAndMoonMark: React.FC<SymbolProps> = ({ className = 'w-12 h-12' 
       cx="60"
       cy="60"
       r="20.5"
-      fill="rgba(61, 9, 102, 0.42)"
-      strokeWidth="1.2"
+      fill="rgba(61, 9, 102, 0.58)"
+      strokeWidth="1.4"
     />
-    <circle cx="60" cy="60" r="16" strokeWidth="0.65" opacity="0.45" />
+    <circle cx="60" cy="60" r="16" strokeWidth="0.85" opacity="0.6" />
 
     {/* Crescent Moon resting in balanced conjunction over the left limb */}
     <path
       d="M64 39.2 A21 21 0 1 0 64 80.8 A16.8 16.8 0 1 1 64 39.2 Z"
-      fill="rgba(22, 4, 38, 0.92)"
-      strokeWidth="1.2"
+      fill="rgba(22, 4, 38, 0.94)"
+      strokeWidth="1.4"
     />
     {/* Fine inner arc shimmer on the solar right edge */}
     <path
@@ -226,22 +226,22 @@ export const OuroborosMark: React.FC<SymbolProps> = ({ className = 'w-64 h-64' }
     aria-hidden="true"
   >
     {/* Subtle seal rings framing the serpent */}
-    <circle cx="100" cy="100" r="88" strokeWidth="0.55" opacity="0.28" />
-    <circle cx="100" cy="100" r="52" strokeWidth="0.55" opacity="0.24" />
+    <circle cx="100" cy="100" r="88" strokeWidth="0.85" opacity="0.46" />
+    <circle cx="100" cy="100" r="52" strokeWidth="0.85" opacity="0.4" />
     <circle
       cx="100"
       cy="100"
       r="84"
-      strokeWidth="0.5"
+      strokeWidth="0.7"
       strokeDasharray="1.5 6"
-      opacity="0.22"
+      opacity="0.38"
     />
 
     {/* Smooth tapered serpent body */}
     <path
       d={OUROBOROS_GEOMETRY.bodyPath}
-      fill="rgba(43, 6, 74, 0.28)"
-      strokeWidth="1.05"
+      fill="rgba(43, 6, 74, 0.42)"
+      strokeWidth="1.3"
     />
 
     {/* Engraved dorsal chevrons */}
@@ -249,8 +249,8 @@ export const OuroborosMark: React.FC<SymbolProps> = ({ className = 'w-64 h-64' }
       <path
         key={idx}
         d={tick.d}
-        strokeWidth="0.7"
-        opacity={tick.opacity.toFixed(2)}
+        strokeWidth="0.85"
+        opacity={Math.min(0.9, tick.opacity + 0.2).toFixed(2)}
       />
     ))}
 
@@ -283,9 +283,9 @@ export const HeraldicEagleDivider: React.FC = () => (
     aria-hidden="true"
     className="mx-auto flex max-w-2xl items-center justify-center gap-5 px-5 py-4 sm:py-6"
   >
-    <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#5B1291]/60 to-[#D99B26]/45" />
-    <DoubleHeadedEagleMark className="h-9 w-12 shrink-0 text-[#D99B26]/65" />
-    <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#5B1291]/60 to-[#D99B26]/45" />
+    <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#5B1291]/75 to-[#D99B26]/65" />
+    <DoubleHeadedEagleMark className="h-11 w-14 shrink-0 text-[#E8B84B]/90 drop-shadow-[0_0_12px_rgba(217,155,38,0.28)]" />
+    <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#5B1291]/75 to-[#D99B26]/65" />
   </div>
 );
 
@@ -294,8 +294,8 @@ export const CelestialConjunctionDivider: React.FC = () => (
     aria-hidden="true"
     className="mx-auto flex max-w-2xl items-center justify-center gap-5 px-5 py-4 sm:py-6"
   >
-    <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#5B1291]/60 to-[#D99B26]/45" />
-    <SunAndMoonMark className="h-10 w-10 shrink-0 text-[#D99B26]/65" />
-    <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#5B1291]/60 to-[#D99B26]/45" />
+    <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#5B1291]/75 to-[#D99B26]/65" />
+    <SunAndMoonMark className="h-12 w-12 shrink-0 text-[#E8B84B]/90 drop-shadow-[0_0_12px_rgba(217,155,38,0.28)]" />
+    <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#5B1291]/75 to-[#D99B26]/65" />
   </div>
 );
