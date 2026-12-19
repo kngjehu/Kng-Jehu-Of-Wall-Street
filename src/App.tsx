@@ -13,6 +13,13 @@ import {
 import { Navbar } from './components/Navbar';
 import { GlowCard } from './components/GlowCard';
 import { SocialGlyph, StarOfDavidMark } from './components/SocialIcons';
+import {
+  CelestialConjunctionDivider,
+  DoubleHeadedEagleMark,
+  HeraldicEagleDivider,
+  OuroborosMark,
+  SunAndMoonMark,
+} from './components/BrandSymbols';
 
 const PORTRAIT_SRC = '/assets/aistudio/20260918_150033_278890f8.png';
 
@@ -72,7 +79,21 @@ export default function App() {
 
       <main className="relative z-10">
         {/* HERO SECTION — PROFILE PICTURE AT THE TOP */}
-        <section className="mx-auto max-w-4xl px-5 pt-8 pb-16 sm:px-8 sm:pt-12 sm:pb-24">
+        <section className="relative mx-auto max-w-4xl px-5 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16">
+          {/* Subtle Sun & Moon Conjunction flanking hero canvas (desktop only) */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -left-24 top-16 hidden xl:block text-[#D99B26] animate-celestial-breathe"
+          >
+            <SunAndMoonMark className="h-28 w-28" />
+          </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-24 bottom-20 hidden xl:block text-[#D99B26] animate-celestial-breathe"
+          >
+            <SunAndMoonMark className="h-24 w-24" />
+          </div>
+
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
@@ -204,17 +225,28 @@ export default function App() {
           </motion.div>
         </section>
 
+        {/* HERALDIC SECTION DIVIDER — DOUBLE-HEADED EAGLE */}
+        <HeraldicEagleDivider />
+
         {/* SECTION 01: LEARN TO TRADE SMARTER — LINK STACK */}
         <section
           id="trading-desk"
-          className="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16"
+          className="relative mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16"
         >
+          {/* Subtle Ouroboros circular watermark framing the trading education section */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 flex justify-center sm:top-2"
+          >
+            <OuroborosMark className="h-[240px] w-[240px] sm:h-[310px] sm:w-[310px] text-[#D99B26] opacity-[0.08] animate-ouroboros-slow" />
+          </div>
+
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, ease: REVEAL_EASE }}
-            className="text-center"
+            className="relative z-10 text-center"
           >
             <p className="font-mono text-xs tracking-[0.22em] text-[#D99B26]">
               01 · Elite Access
@@ -224,11 +256,21 @@ export default function App() {
             </h2>
           </motion.div>
 
-          <div className="mt-10 space-y-4">
+          <div className="relative z-10 mt-10 space-y-4">
             {DESK_OFFERINGS.map((offering, idx) => {
+              const isMentorship = offering.id === 'mentorship-signals';
               const cardContent = (
-                <div className="flex flex-col justify-between gap-5 p-6 sm:flex-row sm:items-center sm:p-7">
-                  <div className="min-w-0">
+                <div className="relative flex flex-col justify-between gap-5 p-6 sm:flex-row sm:items-center sm:p-7">
+                  {/* Subtle heraldic eagle insignia inside the course/mentorship card */}
+                  {isMentorship && (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute right-6 top-1/2 hidden -translate-y-1/2 sm:block"
+                    >
+                      <DoubleHeadedEagleMark className="h-24 w-32 text-[#D99B26] opacity-[0.06] transition-opacity duration-300 group-hover:opacity-[0.12]" />
+                    </div>
+                  )}
+                  <div className="relative z-10 min-w-0">
                     <p className="font-mono text-xs tracking-widest text-[#D99B26] tabular-nums">
                       {offering.index} · {offering.subtitle}
                     </p>
@@ -240,7 +282,7 @@ export default function App() {
                     </p>
                   </div>
 
-                  <div className="shrink-0">
+                  <div className="relative z-10 shrink-0">
                     {offering.external ? (
                       <span className="btn-gold-external inline-flex items-center gap-2 rounded-xl px-5 py-3 text-xs font-bold tracking-wide whitespace-nowrap">
                         <span>{offering.actionLabel}</span>
@@ -283,11 +325,21 @@ export default function App() {
           </div>
         </section>
 
+        {/* CELESTIAL SECTION DIVIDER — SUN & MOON CONJUNCTION */}
+        <CelestialConjunctionDivider />
+
         {/* SECTION 02: DIRECT SOCIALS */}
         <section
           id="channels"
-          className="mx-auto max-w-4xl px-5 py-14 sm:px-8 sm:py-20"
+          className="relative mx-auto max-w-4xl px-5 py-14 sm:px-8 sm:py-20"
         >
+          {/* Subtle Sun & Moon background accent in empty outer right space */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-28 top-12 hidden xl:block text-[#D99B26] opacity-[0.06]"
+          >
+            <SunAndMoonMark className="h-36 w-36" />
+          </div>
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -383,8 +435,15 @@ export default function App() {
       </main>
 
       {/* QUIET MINIMAL FOOTER */}
-      <footer className="relative z-10 border-t border-[#5B1291]/25 bg-[#020104]">
-        <div className="mx-auto flex max-w-4xl flex-col items-start justify-between gap-5 px-5 py-9 sm:flex-row sm:items-center sm:px-8">
+      <footer className="relative z-10 overflow-hidden border-t border-[#5B1291]/25 bg-[#020104]">
+        {/* Subtle Double-Headed Eagle footer watermark */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+        >
+          <DoubleHeadedEagleMark className="h-24 w-32 text-[#D99B26] opacity-[0.07]" />
+        </div>
+        <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-start justify-between gap-5 px-5 py-9 sm:flex-row sm:items-center sm:px-8">
           <div>
             <div className="flex items-center gap-2.5">
               <span className="font-display text-lg font-bold text-white">
