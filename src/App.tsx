@@ -21,7 +21,7 @@ import {
   SunAndMoonMark,
 } from './components/BrandSymbols';
 
-const PORTRAIT_SRC = '/assets/aistudio/20260918_150033_278890f8.png';
+const PORTRAIT_SRC = '/assets/aistudio/20261225_120855_440ed5ca.png';
 
 const REVEAL_EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -108,15 +108,15 @@ export default function App() {
 
             {/* Top Hero Portrait Banner */}
             <div className="relative overflow-hidden rounded-3xl border border-[#5B1291]/50 bg-[#08020F] shadow-[0_28px_80px_-16px_rgba(0,0,0,0.95),0_0_50px_-18px_rgba(61,9,102,0.7)]">
-              <div className="relative mx-auto w-full aspect-[4/4.3] sm:aspect-[16/11] md:aspect-[16/10] max-h-[540px] overflow-hidden bg-[#040108]">
+              <div className="relative mx-auto w-full aspect-[4/4.3] sm:aspect-[16/11] md:aspect-[16/10] max-h-[560px] overflow-hidden bg-[#040108]">
                 {!portraitError ? (
                   <motion.img
                     style={{ scale: portraitScale }}
                     src={PORTRAIT_SRC}
-                    alt="Kng Jehu Of Wall Street wearing a bespoke dark royal purple suit"
+                    alt="Kng Jehu Of Wall Street wearing a bespoke dark royal purple suit and Santa hat"
                     referrerPolicy="no-referrer"
                     onError={() => setPortraitError(true)}
-                    className="h-full w-full object-cover object-top will-change-transform"
+                    className="h-full w-full object-cover object-[50%_18%] will-change-transform"
                   />
                 ) : (
                   <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#2B064A] via-[#120220] to-[#020104] p-8 text-center">
